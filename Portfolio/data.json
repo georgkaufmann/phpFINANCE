@@ -1,0 +1,37 @@
+{
+    "banks": {
+        "IngDiBa": {
+            "accounts": {
+                "ING_giro": {
+                    "name": "ING Girokonto",
+                    "type": "checking",
+                    "color": "#ff6200"
+                },
+                "ING_depot": {
+                    "name": "ING Depot",
+                    "type": "depot",
+                    "color": "#1a365d"
+                }
+            }
+        }
+    },
+    "snapshots": [
+        {
+            "date": "2026-11-01",
+            "bank": "IngDiBa",
+            "account": "ING_depot",
+            "holdings": [
+                {
+                    "isin": "MSCI World",
+                    "shares": 155,
+                    "price": 104.2
+                },
+                {
+                    "isin": "Bert",
+                    "shares": 100,
+                    "price": 10.5
+                }
+            ]
+        }
+    ]
+}

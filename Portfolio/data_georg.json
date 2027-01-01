@@ -1,0 +1,118 @@
+{
+    "banks": {
+        "Postbank": {
+            "accounts": {
+                "PB_giro": {
+                    "name": "PB Girokonto",
+                    "type": "checking",
+                    "color": "#ff6b6b"
+                },
+                "PB_tages": {
+                    "name": "PB Tagesgeld",
+                    "type": "checking",
+                    "color": "#e63946"
+                },
+                "PB_spar": {
+                    "name": "PB Sparplan",
+                    "type": "checking",
+                    "color": "#9b2226"
+                }
+            }
+        },
+        "IngDiBa": {
+            "accounts": {
+                "ING_giro": {
+                    "name": "ING Girokonto",
+                    "type": "checking",
+                    "color": "#90cdf4"
+                },
+                "ING_tages": {
+                    "name": "ING Tagesgeld",
+                    "type": "checking",
+                    "color": "#3182ce"
+                },
+                "ING_spar": {
+                    "name": "ING Sparplan",
+                    "type": "checking",
+                    "color": "#1a365d"
+                },
+                "ING_depot": {
+                    "name": "ING Depot",
+                    "type": "depot",
+                    "color": "#1a365d"
+                }
+            }
+        }
+    },
+    "snapshots": [
+        {
+            "date": "2026-10-01",
+            "bank": "Postbank",
+            "account": "PB_giro",
+            "balance": 400
+        },
+        {
+            "date": "2026-10-15",
+            "bank": "Postbank",
+            "account": "PB_tages",
+            "balance": 750
+        },
+        {
+            "date": "2026-10-16",
+            "bank": "IngDiBa",
+            "account": "ING_depot",
+            "holdings": [
+                {
+                    "isin": "MSCI World",
+                    "shares": 152,
+                    "price": 102.5
+                },
+                {
+                    "isin": "Bert",
+                    "shares": 100,
+                    "price": 10
+                }
+            ]
+        },
+        {
+            "date": "2026-12-31",
+            "bank": "Postbank",
+            "account": "PB_giro",
+            "balance": 3000
+        },
+        {
+            "date": "2026-12-31",
+            "bank": "IngDiBa",
+            "account": "ING_depot",
+            "holdings": [
+                {
+                    "isin": "MSCI World",
+                    "shares": 100,
+                    "price": 10
+                },
+                {
+                    "isin": "Bert",
+                    "shares": 100,
+                    "price": 10
+                }
+            ]
+        },
+        {
+            "date": "2027-01-01",
+            "bank": "IngDiBa",
+            "account": "ING_depot",
+            "holdings": [
+                {
+                    "isin": "MSCI World",
+                    "shares": 152,
+                    "price": 102.5
+                },
+                {
+                    "isin": "Bert",
+                    "shares": 100,
+                    "price": 10
+                }
+            ]
+        }
+    ]
+}
